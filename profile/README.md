@@ -1,20 +1,18 @@
-## Hi there 👋
 
-<!--
 <div align="center">
-
-<img src="./KP-Hosting-GitHub.png" alt="KP Hosting Development" width="220">
-
 
 # KP Hosting Development
 
 ### Independent Technology Project
 
-**Developing secure technology for the future.**
+**Software Development · Cybersecurity · Cloud Infrastructure**
 
-🇦🇹 Austria · Established 2024
+🇦🇹 Austria | Established 2024
 
 [Official Website](https://kphosting.eu)
+
+![Status](https://img.shields.io/badge/Status-In_Development-blue)
+![Project](https://img.shields.io/badge/Project-Non--Commercial-green)
 
 </div>
 
@@ -24,12 +22,12 @@
 
 KP Hosting Development is an independent,
 non-commercial technology project founded
-by Klaus Perner in Austria.
+in 2024 by Klaus Perner in Austria.
 
-We focus on software engineering, cybersecurity,
-cloud infrastructure and open-source development.
+Our mission is to develop secure, reliable
+and privacy-focused technology.
 
-## Our Development Projects
+## Our Projects
 
 | Project | Status |
 |---|---|
@@ -38,21 +36,21 @@ cloud infrastructure and open-source development.
 | KP Hash Verify | Planned |
 | KP Security Toolkit | Planned |
 | KP Developer Center | Planned |
-| KP Software & Download Center | Planned |
+| KP Download Center | Planned |
 
 ## Our Principles
 
 - Security by Design
 - Privacy by Design
 - Open-Source Development
-- Digital Innovation
 - Responsible Software Engineering
 - Transparency
+- Digital Innovation
 
-## Our Mission
+## Contact
 
-Building secure, reliable and privacy-focused
-technology for an independent developer community.
+- Website: https://kphosting.eu
+- Email: support@kphosting.eu
 
 ## Project Leadership
 
@@ -63,20 +61,8 @@ Founder & Project Lead
 
 <div align="center">
 
-**KP Hosting Development**
-
-Independent. Secure. Innovative.
+**Independent. Secure. Innovative.**
 
 © 2024–2026 KP Hosting
 
 </div>
-
-
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
