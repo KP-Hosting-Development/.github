@@ -3,6 +3,9 @@
 <!--
 <div align="center">
 
+<img src="./KP-Hosting-GitHub.png" alt="KP Hosting Development" width="220">
+
+
 # KP Hosting Development
 
 ### Independent Technology Project
